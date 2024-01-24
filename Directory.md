@@ -1,6 +1,7 @@
 # Figma Projects
 
 ### React Movie App: [Click here](https://www.figma.com/proto/AO0qcTKh2j5nIJ7ujRQRzH/Movie-App?node-id=78-134&scaling=scale-down&page-id=78%3A62)
-### React Weather App Variation 1: [Click here](https://www.figma.com/proto/5L6YrAAqFrsGCSsTIqNZeS/React-Weather-App?node-id=87-3&scaling=scale-down&page-id=87%3A2)
-### React Weather App Variation 2: [Click here](https://www.figma.com/proto/AO0qcTKh2j5nIJ7ujRQRzH/Movie-App?type=design&node-id=577-3&t=pTrNf2uqp8ItDAKS-0&scaling=scale-down&page-id=577%3A2)
+### React Weather App Version 1: [Click here](https://www.figma.com/proto/5L6YrAAqFrsGCSsTIqNZeS/React-Weather-App?node-id=87-3&scaling=scale-down&page-id=87%3A2)
+### React Weather App Version 2: [Click here](https://www.figma.com/proto/AO0qcTKh2j5nIJ7ujRQRzH/Movie-App?type=design&node-id=577-3&t=pTrNf2uqp8ItDAKS-0&scaling=scale-down&page-id=577%3A2)
+### React Weather App Version 3: [Click here](https://www.figma.com/proto/AO0qcTKh2j5nIJ7ujRQRzH/Movie-App?type=design&node-id=541-2&scaling=scale-down&page-id=510%3A26)
 ### React Ecommerce Website: [Click here](https://www.figma.com/proto/AO0qcTKh2j5nIJ7ujRQRzH/Movie-App?type=design&node-id=254-2325&scaling=scale-down&page-id=254%3A2324)
